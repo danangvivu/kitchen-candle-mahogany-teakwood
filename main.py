@@ -1,3 +1,11 @@
+"""Kitchen Candle entry: one inspired-by Mahogany Teakwood recipe card.
+
+Writes the 963-character recipe to /output/entry.txt for the judge.
+Amounts are weighable grams: 180g coconut-soy wax at a 10% fragrance
+load (18g split across the four public notes), CD-12 wick, quantified
+melt/add/pour temperatures and a 10-14 day cure.
+"""
+
 import os
 
 ENTRY = """Mahogany Teakwood kitchen candle (inspired-by, original blend)
